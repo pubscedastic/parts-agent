@@ -1,0 +1,14 @@
+# Secrets: never commit
+.env
+
+# macOS clutter
+.DS_Store
+
+# Python and uv files that are rebuilt, never committed
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
